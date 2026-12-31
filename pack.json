@@ -506,6 +506,18 @@
       "type": "mod"
     },
     {
+      "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/UWjYzO61/open-parties-and-claims-fabric-26.3-0.34.1.jar",
+      "name": "open",
+      "version": "parties-and-claims-fabric-26.3-0.34.1",
+      "type": "mod"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/kOE5HGwC/versions/s2nm4hKe/opac-warfare-26.3-fabric.jar",
+      "name": "opac",
+      "version": "warfare-26.3-fabric",
+      "type": "mod"
+    },
+    {
       "url": "https://cdn.modrinth.com/data/ssyvO6WG/versions/CtzKCBur/opentogether-v26.3.0-mc26.3.x%2Bfabric.jar",
       "name": "opentogether",
       "version": "v26.3.0-mc26.3.x+fabric",
@@ -759,8 +771,8 @@
     },
     {
       "url": "https://cdn.modrinth.com/data/Ey3OuBuM/versions/rTy1nXtO/Voxy%20SeedGen%200.3.1%2026.3%20Fabric.jar",
-      "name": "sv-voxy-seedgen",
-      "version": "rTy1nXtO",
+      "name": "sv-voxy",
+      "version": "seedgen-rTy1nXtO",
       "type": "mod"
     },
     {
@@ -786,6 +798,12 @@
       "name": "sv-weskersons",
       "version": "torches-2Dt11skt",
       "type": "resourcepack"
+    },
+    {
+      "url": "https://cdn.modrinth.com/data/EnPUzSTg/versions/gFmt4Hxd/XaeroPlus-2.37.5%2Bfabric-26.3-WM1.47.10-MM26.6.8.jar",
+      "name": "XaeroPlus",
+      "version": "2.37.5+fabric-26.3-WM1.47.10-MM26.6.8",
+      "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/YJgkgKMm/versions/E7slFfkn/xaeros-map-server-utils-1.1.0.jar",
