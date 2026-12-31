@@ -3,56 +3,56 @@
   "sync": [
     {
       "url": "https://cdn.modrinth.com/data/JTNe4RSx/versions/XlOLQagx/2032-world-height-1.4%2Bdatapack.jar",
-      "name": "sv-2032-world-height",
-      "version": "XlOLQagx",
+      "name": "2032",
+      "version": "world-height-1.4+datapack",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/ti9eZ3CP/versions/5AwqwB2M/%C2%A7l3D%C2%A7f%20Ladders%20v1.2.3%20-%2026.4.zip",
-      "name": "sv-3d-ladders",
-      "version": "5AwqwB2M",
+      "name": "sv-3d",
+      "version": "ladders-5AwqwB2M",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/Dt9uLOmM/skinlayers3d-fabric-1.12.0-mc26.3.jar",
-      "name": "sv-3dskinlayers",
-      "version": "Dt9uLOmM",
+      "name": "skinlayers3d",
+      "version": "fabric-1.12.0-mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/4RSNGDRJ/versions/47Jvlqap/AdminCommands-Fabric-Universal-1.13.jar",
-      "name": "sv-admintools",
-      "version": "47Jvlqap",
+      "name": "AdminCommands",
+      "version": "Fabric-Universal-1.13",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/2AGEDxxX/AdvancedCoreInfo-fabric-26.3-1.7.0.jar",
-      "name": "sv-advanced-core-info",
-      "version": "2AGEDxxX",
+      "name": "AdvancedCoreInfo",
+      "version": "fabric-26.3-1.7.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/PEPVViac/versions/hpTH6GtJ/AdvancedLootInfo-fabric-26.3-3.0.0.jar",
-      "name": "sv-advanced-loot-info",
-      "version": "hpTH6GtJ",
+      "name": "AdvancedLootInfo",
+      "version": "fabric-26.3-3.0.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/9NM0dXub/versions/CWKBEIsY/AdvancementPlaques-26.3-fabric-1.7.3.jar",
-      "name": "sv-advancement-plaques",
-      "version": "CWKBEIsY",
+      "name": "AdvancementPlaques",
+      "version": "26.3-fabric-1.7.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/nUay74Bn/versions/DtvKXM6z/All-in-One-VeinMiner-TreeFelle-1.2.0.jar",
-      "name": "sv-all-in-one-veinminer",
-      "version": "DtvKXM6z",
+      "name": "All",
+      "version": "in-One-VeinMiner-TreeFelle-1.2.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/nSBWPz6x/alternate-current-mc26.3-1.9.0.jar",
-      "name": "sv-alternate-current",
-      "version": "nSBWPz6x",
+      "name": "alternate",
+      "version": "current-mc26.3-1.9.0",
       "type": "mod"
     },
     {
@@ -63,140 +63,140 @@
     },
     {
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/PHjDtQay/appleskin-fabric-mc26.3-3.0.10.jar",
-      "name": "sv-appleskin",
-      "version": "PHjDtQay",
+      "name": "appleskin",
+      "version": "fabric-mc26.3-3.0.10",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/YfNEFRMS/architectury-fabric-22.1.9.jar",
-      "name": "sv-architectury-api",
-      "version": "YfNEFRMS",
+      "name": "architectury",
+      "version": "fabric-22.1.9",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/1Lk71gxV/BadOptimizations-3.0.3-26.1-4.jar",
-      "name": "sv-badoptimizations",
-      "version": "1Lk71gxV",
+      "name": "BadOptimizations",
+      "version": "3.0.3-26.1-4",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/OfKzpbRU/versions/JRdDTG3M/baguettelib-26.3-Fabric-2.0.9.jar",
-      "name": "sv-baguettelib",
-      "version": "JRdDTG3M",
+      "name": "baguettelib",
+      "version": "26.3-Fabric-2.0.9",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/Y4W5Ikou/balm-fabric-26.3-26.3.0.4.jar",
-      "name": "sv-balm",
-      "version": "Y4W5Ikou",
+      "name": "balm",
+      "version": "fabric-26.3-26.3.0.4",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/C00Y5Ci9/versions/GD3DDnaf/beautifiedchatserver-26.3.0-4.1.jar",
-      "name": "sv-beautified-chat-server",
-      "version": "GD3DDnaf",
+      "name": "beautifiedchatserver",
+      "version": "26.3.0-4.1",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/PGGrfcvL/versions/WinXZxj9/Better%20Lanterns%20v1.4.1%20-%2026.4.zip",
-      "name": "sv-better-lanterns",
-      "version": "WinXZxj9",
+      "name": "sv-better",
+      "version": "lanterns-WinXZxj9",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
-      "name": "sv-better-leaves",
-      "version": "w4ReEpuG",
+      "name": "Better",
+      "version": "Leaves-9.6",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/kqJFAPU9/versions/M3Fe5t0L/bettermounthud-1.3.1.jar",
-      "name": "sv-better-mount-hud",
-      "version": "M3Fe5t0L",
+      "name": "bettermounthud",
+      "version": "1.3.1",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/Effrh3ze/versions/DSzD6WsI/bettersmoke-0.1.2%2B26.3.jar",
-      "name": "sv-better-smoke",
-      "version": "DSzD6WsI",
+      "name": "bettersmoke",
+      "version": "0.1.2+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/n6PXGAoM/versions/ToZHtO1f/betterstats-5.10.0%2Bfn-26.3.jar",
-      "name": "sv-better-stats",
-      "version": "ToZHtO1f",
+      "name": "betterstats",
+      "version": "5.10.0+fn-26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/XB7u4eSf/BetterF3-20.0.0-Fabric-26.3.jar",
-      "name": "sv-betterf3",
-      "version": "XB7u4eSf",
+      "name": "BetterF3",
+      "version": "20.0.0-Fabric-26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/LS20Llnw/versions/BsvIk1pF/better_tab-2.3.0%2B26.2-fabric.jar",
-      "name": "sv-bettertabinfo",
-      "version": "BsvIk1pF",
+      "name": "better_tab",
+      "version": "2.3.0+26.2-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/BlduBopd/versions/ZzVuog9E/brewingrecipes-26.3-1.0.0%2B26.3.jar",
-      "name": "sv-brewingrecipes",
-      "version": "ZzVuog9E",
+      "name": "brewingrecipes",
+      "version": "26.3-1.0.0+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/JlCCrfKD/c2me-fabric-mc26.3-0.4.2-alpha.0.134.jar",
-      "name": "sv-c2me-fabric",
-      "version": "JlCCrfKD",
+      "name": "c2me",
+      "version": "fabric-mc26.3-0.4.2-alpha.0.134",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/UDkZRIuc/chatanimation-fabric-1.3.6%2Bmc26.3.jar",
-      "name": "sv-chatanimation",
-      "version": "UDkZRIuc",
+      "name": "chatanimation",
+      "version": "fabric-1.3.6+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/MOqt4Z5n/versions/d5wgtdWi/chatpatches-8.0.1%2B26.3-fabric.jar",
-      "name": "sv-chatpatches",
-      "version": "d5wgtdWi",
+      "name": "chatpatches",
+      "version": "8.0.1+26.3-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar",
-      "name": "sv-cloth-config",
-      "version": "vlfDgGDj",
+      "name": "cloth",
+      "version": "config-fabric-26.3.172",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/BjldRMpW/collective-26.3.0-9.13.jar",
-      "name": "sv-collective",
-      "version": "BjldRMpW",
+      "name": "collective",
+      "version": "26.3.0-9.13",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/tvuSEM6E/versions/tDQ9kuO2/constantmusic-1.1.5-fabric%2B26.3.jar",
-      "name": "sv-constant-music",
-      "version": "tDQ9kuO2",
+      "name": "constantmusic",
+      "version": "1.1.5-fabric+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
-      "name": "sv-continuity",
-      "version": "Jt2sCWTQ",
+      "name": "continuity",
+      "version": "3.0.1+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/V6AbRm67/Controlling-fabric-26.3-26.3.4.jar",
-      "name": "sv-controlling",
-      "version": "V6AbRm67",
+      "name": "Controlling",
+      "version": "fabric-26.3-26.3.4",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/pqvUbuK1/versions/FZ699BSy/craft_config-1.1.17%2B26.3-fabric.jar",
-      "name": "sv-craft-config",
-      "version": "FZ699BSy",
+      "name": "craft_config",
+      "version": "1.1.17+26.3-fabric",
       "type": "mod"
     },
     {
@@ -207,152 +207,152 @@
     },
     {
       "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/CGyl1P7E/cwb-5.0.1%2B26.3.jar",
-      "name": "sv-cubes-without-borders",
-      "version": "CGyl1P7E",
+      "name": "cwb",
+      "version": "5.0.1+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/alhWWxax/versions/i9qer0In/cull-fewer-leaves-1.1.3%2B26.1-fabric.jar",
-      "name": "sv-cull-fewer-leaves",
-      "version": "i9qer0In",
+      "name": "cull",
+      "version": "fewer-leaves-1.1.3+26.1-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/2TVRT8jH/versions/pbrD0tCQ/DailyDad-Server-fabric-26.3-4.0.0.jar",
-      "name": "sv-daily-dad-server",
-      "version": "pbrD0tCQ",
+      "name": "DailyDad",
+      "version": "Server-fabric-26.3-4.0.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/czyFT0J7/dynamic-fps-3.11.11%2Bminecraft-26.3.0-fabric.jar",
-      "name": "sv-dynamic-fps",
-      "version": "czyFT0J7",
+      "name": "dynamic",
+      "version": "fps-3.11.11+minecraft-26.3.0-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/OZBR5JT5/versions/Unluz4cP/easyanvils-v26.3.1-mc26.3.x%2Bfabric.jar",
-      "name": "sv-easy-anvils",
-      "version": "Unluz4cP",
+      "name": "easyanvils",
+      "version": "v26.3.1-mc26.3.x+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/Xs5qsr6J/versions/XK3kPsJT/easy-leads-1.1.2.jar",
-      "name": "sv-easy-leads",
-      "version": "XK3kPsJT",
+      "name": "easy",
+      "version": "leads-1.1.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/74oaolkD/easymagic-v26.3.1-mc26.3.x%2Bfabric.jar",
-      "name": "sv-easy-magic",
-      "version": "74oaolkD",
+      "name": "easymagic",
+      "version": "v26.3.1-mc26.3.x+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/gA5euN8S/versions/qauAnBpV/easyshulkerboxes-v26.3.4-mc26.3.x%2Bfabric.jar",
-      "name": "sv-easy-shulker-boxes",
-      "version": "qauAnBpV",
+      "name": "easyshulkerboxes",
+      "version": "v26.3.4-mc26.3.x+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/e1uESIFS/versions/tX7ygMGr/ecl-0.2.jar",
-      "name": "sv-ecl",
-      "version": "tX7ygMGr",
+      "name": "ecl",
+      "version": "0.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/uZf2qbql/EnchantmentDescriptions-fabric-MC26.3-26.3.0.2.jar",
-      "name": "sv-enchantment-descriptions",
-      "version": "uZf2qbql",
+      "name": "EnchantmentDescriptions",
+      "version": "fabric-MC26.3-26.3.0.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/UUP6jAsn/entity_model_features-3.3.17-26.3-fabric.jar",
-      "name": "sv-entity-model-features",
-      "version": "UUP6jAsn",
+      "name": "entity_model_features",
+      "version": "3.3.17-26.3-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/GhNW7PQ9/entityculling-fabric-1.12.3-mc26.3.jar",
-      "name": "sv-entityculling",
-      "version": "GhNW7PQ9",
+      "name": "entityculling",
+      "version": "fabric-1.12.3-mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/Zr5HBjAL/entity_texture_features-7.2.11-26.3-fabric.jar",
-      "name": "sv-entitytexturefeatures",
-      "version": "Zr5HBjAL",
+      "name": "entity_texture_features",
+      "version": "7.2.11-26.3-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/wexdDE9W/Essential_1-5-3_fabric_26-3.jar",
-      "name": "sv-essential",
-      "version": "wexdDE9W",
+      "name": "Essential_1",
+      "version": "5-3_fabric_26-3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/6udpuGCH/versions/scd0ojNG/EvenBetterEnchants_v3_1.21.5%2B.zip",
-      "name": "sv-even-better-enchants",
-      "version": "scd0ojNG",
+      "name": "sv-even",
+      "version": "better-enchants-scd0ojNG",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/YMXVHvhm/versions/zqxqDde5/extra_entity_features-26.3-fabric-1.1.0.jar",
-      "name": "sv-extra-entity-features",
-      "version": "zqxqDde5",
+      "name": "extra_entity_features",
+      "version": "26.3-fabric-1.1.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar",
-      "name": "sv-fabric-api",
-      "version": "uim1dISX",
+      "name": "fabric-api",
+      "version": "0.170.0+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
-      "name": "sv-fabric-language-kotlin",
-      "version": "5gm6MHc3",
+      "name": "fabric-language",
+      "version": "kotlin-1.14.4+kotlin.2.5.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/I3d6FlUX/Fancy%20Crops%20v1.4.zip",
-      "name": "sv-fancy-crops",
-      "version": "I3d6FlUX",
+      "name": "sv-fancy",
+      "version": "crops-I3d6FlUX",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
-      "name": "sv-ferrite-core",
-      "version": "d5ddUdiB",
+      "name": "ferritecore",
+      "version": "9.0.0-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/JpKvrr9J/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
-      "name": "sv-forge-config-api-port",
-      "version": "JpKvrr9J",
+      "name": "ForgeConfigAPIPort",
+      "version": "v26.3.1-mc26.3.x-Fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/xfE3qfr5/FreshAnimations_v1.11.2_26.1%2B.zip",
-      "name": "sv-fresh-animations",
-      "version": "xfE3qfr5",
+      "name": "sv-fresh",
+      "version": "animations-xfE3qfr5",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/YkOumqzV/fzzy_config-0.7.7%2Bfix3%2B26.3.jar",
-      "name": "sv-fzzy-config",
-      "version": "YkOumqzV",
+      "name": "fzzy_config",
+      "version": "0.7.7+fix3+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/6DnswkCZ/versions/zZ7eWOC0/heywiki-1.9.1%2B26.3-fabric.jar",
-      "name": "sv-hey-wiki",
-      "version": "zZ7eWOC0",
+      "name": "heywiki",
+      "version": "1.9.1+26.3-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/zhVGUJyW/Iceberg-26.3-fabric-1.4.3.1.jar",
-      "name": "sv-iceberg",
-      "version": "zhVGUJyW",
+      "name": "Iceberg",
+      "version": "26.3-fabric-1.4.3.1",
       "type": "mod"
     },
     {
@@ -363,218 +363,218 @@
     },
     {
       "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/T5V2fmpY/ImmediatelyFast-Fabric-1.17.2%2B26.3.jar",
-      "name": "sv-immediatelyfast",
-      "version": "T5V2fmpY",
+      "name": "ImmediatelyFast",
+      "version": "Fabric-1.17.2+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/U3eoZT3o/versions/dTJIAgRM/infinitetrading-26.3.0-6.1.jar",
-      "name": "sv-infinite-trading",
-      "version": "dTJIAgRM",
+      "name": "infinitetrading",
+      "version": "26.3.0-6.1",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/Boon8xwi/versions/x9zW5XLU/inventoryessentials-fabric-26.3-26.3.0.6.jar",
-      "name": "sv-inventory-essentials",
-      "version": "x9zW5XLU",
+      "name": "inventoryessentials",
+      "version": "fabric-26.3-26.3.0.6",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/5ibSyLAz/versions/5xmlkxER/inventorysorter-fabric-3.0.4%2Bmc26.3.jar",
-      "name": "sv-inventory-sorting",
-      "version": "5xmlkxER",
+      "name": "inventorysorter",
+      "version": "fabric-3.0.4+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/vTN4NRGW/iris-fabric-1.11.7%2Bmc26.3.jar",
-      "name": "sv-iris",
-      "version": "vTN4NRGW",
+      "name": "iris",
+      "version": "fabric-1.11.7+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/ReJLtXi4/versions/Sms0aF3e/IrisExtension-fabric-1.1.0-mc26.3.jar",
-      "name": "sv-iris-extension",
-      "version": "Sms0aF3e",
+      "name": "IrisExtension",
+      "version": "fabric-1.1.0-mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/71CTWqdE/Jade-mc26.3-Fabric-26.3.5.jar",
-      "name": "sv-jade",
-      "version": "71CTWqdE",
+      "name": "Jade",
+      "version": "mc26.3-Fabric-26.3.5",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/IYY9Siz8/versions/nlVdNwtg/jamlib-fabric-2.3.3-26.3.x.jar",
-      "name": "sv-jamlib",
-      "version": "nlVdNwtg",
+      "name": "jamlib",
+      "version": "fabric-2.3.3-26.3.x",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/YOs4tZea/versions/D9osFpip/xercapaint-26.3-2.0.0.jar",
-      "name": "sv-joy-of-painting",
-      "version": "D9osFpip",
+      "name": "xercapaint",
+      "version": "26.3-2.0.0",
       "type": "mod"
     },
     {
       "url": "https://www.curseforge.com/api/v1/mods/1882438/files/10389510/download",
-      "name": "sv-jukebox-addition",
-      "version": "jukeboxaddition-1.0.0+26.3-fabric.jar",
+      "name": "jukeboxaddition",
+      "version": "1.0.0-26.3-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/iBZozRpb/versions/IGfx6QDF/jef-fabric-26.4.1-1.2.0.jar",
-      "name": "sv-just-enough-filtering-jef",
-      "version": "IGfx6QDF",
+      "name": "jef",
+      "version": "fabric-26.4.1-1.2.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/UugdIYJw/krypton-0.3.2.jar",
-      "name": "sv-krypton",
-      "version": "UugdIYJw",
+      "name": "krypton",
+      "version": "0.3.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/bEpr0Arc/versions/1x4fInAx/litematica-fabric-26.3-0.29.3.jar",
-      "name": "sv-litematica",
-      "version": "1x4fInAx",
+      "name": "litematica",
+      "version": "fabric-26.3-0.29.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
-      "name": "sv-lithium",
-      "version": "W9og9eYF",
+      "name": "lithium",
+      "version": "fabric-0.26.6+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://www.curseforge.com/api/v1/mods/1730768/files/10655705/download",
-      "name": "sv-living-horizon",
-      "version": "Living Horizon 0.24.0 (26.3)",
+      "name": "livinghorizon",
+      "version": "0.24.0-mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip",
-      "name": "sv-low-on-fire",
-      "version": "yQdcUfnr",
+      "name": "sv-low",
+      "version": "on-fire-yQdcUfnr",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/GcWjdA9I/versions/FYrw9l7s/malilib-fabric-26.3-0.30.4.jar",
-      "name": "sv-malilib",
-      "version": "FYrw9l7s",
+      "name": "malilib",
+      "version": "fabric-26.3-0.30.4",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/ePSrE1Ng/modernfix-fabric-5.29.1-build.2%2Bmc26.3.jar",
-      "name": "sv-modernfix-mvus",
-      "version": "ePSrE1Ng",
+      "name": "modernfix",
+      "version": "fabric-5.29.1-build.2+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/l3vdx2pJ/modmenu-21.0.3.jar",
-      "name": "sv-modmenu",
-      "version": "l3vdx2pJ",
+      "name": "modmenu",
+      "version": "21.0.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/8qkXwOnk/versions/qpDhYv1Y/morechathistory-2.0.0.jar",
-      "name": "sv-morechathistory",
-      "version": "qpDhYv1Y",
+      "name": "morechathistory",
+      "version": "2.0.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/LeMuMhLv/MouseTweaks-fabric-mc26.3-2.31.jar",
-      "name": "sv-mouse-tweaks",
-      "version": "LeMuMhLv",
+      "name": "MouseTweaks",
+      "version": "fabric-mc26.3-2.31",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/A4YQgwzz/versions/WxJXkQ5G/musicnotification-fabric-3.4.0%2Bmc26.3.jar",
-      "name": "sv-music-notification",
-      "version": "WxJXkQ5G",
+      "name": "musicnotification",
+      "version": "fabric-3.4.0+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/oL18adaQ/versions/BG46xXmQ/NewGlowingOres-%C2%A76%5BBorder%5D%C2%A7r.zip",
-      "name": "sv-new-glowing-ores",
-      "version": "BG46xXmQ",
+      "name": "sv-new",
+      "version": "glowing-ores-BG46xXmQ",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/AtOSAunf/versions/68myitbj/obe%2B26.3-1.3.2.jar",
-      "name": "sv-obe",
-      "version": "68myitbj",
+      "name": "obe+26.3",
+      "version": "1.3.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/ssyvO6WG/versions/CtzKCBur/opentogether-v26.3.0-mc26.3.x%2Bfabric.jar",
-      "name": "sv-open-together",
-      "version": "CtzKCBur",
+      "name": "opentogether",
+      "version": "v26.3.0-mc26.3.x+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/O2zhH8n8/versions/PQqK5ppM/Os%27%20Colorful%20Grasses%20%28Tall%29.zip",
-      "name": "sv-os-colorful-grasses",
-      "version": "PQqK5ppM",
+      "name": "sv-os",
+      "version": "colorful-grasses-PQqK5ppM",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/RSeLon5O/versions/NPLw1nMG/particle_core-0.3.3%2Bfix1%2B26.2.jar",
-      "name": "sv-particle-core",
-      "version": "NPLw1nMG",
+      "name": "particle_core",
+      "version": "0.3.3+fix1+26.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/ZX66K16c/versions/veV20ScD/pickupnotifier-v26.3.0-mc26.3.x%2Bfabric.jar",
-      "name": "sv-pick-up-notifier",
-      "version": "veV20ScD",
+      "name": "pickupnotifier",
+      "version": "v26.3.0-mc26.3.x+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/QQXAdCzh/versions/lgq1ipmm/Ping-Wheel-1.13.1-fabric-26.3.jar",
-      "name": "sv-ping-wheel",
-      "version": "lgq1ipmm",
+      "name": "Ping",
+      "version": "Wheel-1.13.1-fabric-26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/lXytLqWj/placeholder-api-3.2.0%2B26.3.jar",
-      "name": "sv-placeholder-api",
-      "version": "lXytLqWj",
+      "name": "placeholder",
+      "version": "api-3.2.0+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/ZLKQjA7t/versions/H7W3119C/pneumonocore-1.3.1%2B26.3%2BA.jar",
-      "name": "sv-pneumono_core",
-      "version": "H7W3119C",
+      "name": "pneumonocore",
+      "version": "1.3.1+26.3+A",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/Heh3BbSv/versions/5Lz3wCgR/gravestones-1.4.3%2B26.3%2BA.jar",
-      "name": "sv-pneumono_gravestones",
-      "version": "5Lz3wCgR",
+      "name": "gravestones",
+      "version": "1.4.3+26.3+A",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/dadB31Pe/PresenceFootsteps-1.15.0%2B26.3.jar",
-      "name": "sv-presence-footsteps",
-      "version": "dadB31Pe",
+      "name": "PresenceFootsteps",
+      "version": "1.15.0+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/aPdekuq6/PrickleMC-fabric-MC26.3-26.3.0.2.jar",
-      "name": "sv-prickle",
-      "version": "aPdekuq6",
+      "name": "PrickleMC",
+      "version": "fabric-MC26.3-26.3.0.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/DD11hxwX/puzzleslib-v26.3.19-mc26.3.x%2Bfabric.jar",
-      "name": "sv-puzzles-lib",
-      "version": "DD11hxwX",
+      "name": "puzzleslib",
+      "version": "v26.3.19-mc26.3.x+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/j4jO6gCp/versions/4aAhhR1m/Rainbow%20Enchanted%20Glint%201.1.zip",
-      "name": "sv-rainbow-enchantment-glint",
-      "version": "4aAhhR1m",
+      "name": "sv-rainbow",
+      "version": "enchantment-glint-4aAhhR1m",
       "type": "resourcepack"
     },
     {
@@ -591,14 +591,14 @@
     },
     {
       "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/EfchygKx/reeses-sodium-options-fabric-2.2.5%2Bmc26.3.jar",
-      "name": "sv-reeses-sodium-options",
-      "version": "EfchygKx",
+      "name": "reeses",
+      "version": "sodium-options-fabric-2.2.5+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/nfn13YXA/versions/z1eONSUZ/RoughlyEnoughItems-26.3.825.jar",
-      "name": "sv-rei",
-      "version": "z1eONSUZ",
+      "name": "RoughlyEnoughItems",
+      "version": "26.3.825",
       "type": "mod"
     },
     {
@@ -609,152 +609,152 @@
     },
     {
       "url": "https://cdn.modrinth.com/data/Cnejf5xM/versions/UDkHxLtI/rightclickharvest-fabric-4.7.2-26.3.x.jar",
-      "name": "sv-rightclickharvest",
-      "version": "UDkHxLtI",
+      "name": "rightclickharvest",
+      "version": "fabric-4.7.2-26.3.x",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/V8XJ8f5f/versions/iCm8bure/RoughlyEnoughProfessions-fabric-26.3-10.0.0.jar",
-      "name": "sv-roughly-enough-professions-rep",
-      "version": "iCm8bure",
+      "name": "RoughlyEnoughProfessions",
+      "version": "fabric-26.3-10.0.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/1Bq5Kt0g/versions/2RSfm1Qa/runesight-fabric-1.0.0%2Bfabric.jar",
-      "name": "sv-runesight",
-      "version": "2RSfm1Qa",
+      "name": "runesight",
+      "version": "fabric-1.0.0+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Rk0njkTn/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
-      "name": "sv-scalablelux",
-      "version": "Rk0njkTn",
+      "name": "ScalableLux",
+      "version": "fabric-mc26.3-0.3.0-alpha.0.7-all",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/wV79bLRS/Searchables-fabric-26.3-1.0.3.jar",
-      "name": "sv-searchables",
-      "version": "wV79bLRS",
+      "name": "Searchables",
+      "version": "fabric-26.3-1.0.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/coyNPDey/versions/kXqF7GNP/seeu-fabric-26.3-0.9.6.jar",
-      "name": "sv-seeu",
-      "version": "kXqF7GNP",
+      "name": "seeu",
+      "version": "fabric-26.3-0.9.6",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/8IFHiuMI/versions/1UTGY01T/simplemodsync-fabric-26.3-1.4.2.jar",
-      "name": "sv-simple-mod-sync",
-      "version": "1UTGY01T",
+      "name": "simplemodsync",
+      "version": "fabric-26.3-1.4.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/6mgv79ZZ/voicechat-fabric-2.6.28%2B26.3.jar",
-      "name": "sv-simple-voice-chat",
-      "version": "6mgv79ZZ",
+      "name": "voicechat",
+      "version": "fabric-2.6.28+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/bAZQdGpg/sodium-fabric-0.9.2%2Bmc26.3.jar",
-      "name": "sv-sodium",
-      "version": "bAZQdGpg",
+      "name": "sodium-fabric",
+      "version": "0.9.2+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/fs5l9Q1U/sodium-extra-fabric-0.9.5%2Bmc26.3.jar",
-      "name": "sv-sodium-extra",
-      "version": "fs5l9Q1U",
+      "name": "sodium-extra",
+      "version": "fabric-0.9.5+mc26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar",
-      "name": "sv-sound-physics-remastered",
-      "version": "JETFdFk8",
+      "name": "sound",
+      "version": "physics-remastered-fabric-1.5.5+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/9no1HuPN/spark-1.10.199-fabric.jar",
-      "name": "sv-spark",
-      "version": "9no1HuPN",
+      "name": "spark",
+      "version": "1.10.199-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/mQWkB9ON/versions/2ApxamAM/stackrefill-26.3.0-6.2.jar",
-      "name": "sv-stack-refill",
-      "version": "2ApxamAM",
+      "name": "stackrefill",
+      "version": "26.3.0-6.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/YQfNUZZ2/versions/s81Im5SQ/standing_on_air-universal-26.3-26.4.1-1.2.1.jar",
-      "name": "sv-standing-on-air",
-      "version": "s81Im5SQ",
+      "name": "standing_on_air",
+      "version": "universal-26.3-26.4.1-1.2.1",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/Eldc1g37/versions/Ux3EBNKE/tcdcommons-5.10.0%2Bfn-26.3.jar",
-      "name": "sv-tcdcommons",
-      "version": "Ux3EBNKE",
+      "name": "tcdcommons",
+      "version": "5.10.0+fn-26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/pUsTu0Hi/versions/Y7lmVtnz/Weskerson%27s%203D%20Items.zip",
-      "name": "sv-tools-and-utils",
-      "version": "Y7lmVtnz",
+      "name": "sv-tools",
+      "version": "and-utils-Y7lmVtnz",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/qpPoAL6m/versions/FKbMeHEw/trade-cycling-fabric-1.0.23%2B26.3.jar",
-      "name": "sv-trade-cycling",
-      "version": "FKbMeHEw",
+      "name": "trade",
+      "version": "cycling-fabric-1.0.23+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/UeDAoEyD/versions/tibIDGe6/TrueAdaptiveMusic-fabric-2.10.1%2B26.3.jar",
-      "name": "sv-true-adaptive-music",
-      "version": "tibIDGe6",
+      "name": "TrueAdaptiveMusic",
+      "version": "fabric-2.10.1+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/YS3ZignI/versions/p355VFOy/tt20-0.9.4%2Bmc26.3-fabric.jar",
-      "name": "sv-tt20",
-      "version": "p355VFOy",
+      "name": "tt20",
+      "version": "0.9.4+mc26.3-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/gWO6Zqey/versions/U5vsfwe5/vanilla-refresh-1.4.33.jar",
-      "name": "sv-vanilla-refresh",
-      "version": "U5vsfwe5",
+      "name": "vanilla",
+      "version": "refresh-1.4.33",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/rcsB2H1O/visualworkbench-v26.3.0-mc26.3.x%2Bfabric.jar",
-      "name": "sv-visual-workbench",
-      "version": "rcsB2H1O",
+      "name": "visualworkbench",
+      "version": "v26.3.0-mc26.3.x+fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/xuX8fZOf/vmp-fabric-mc26.3-0.2.0%2Bbeta.7.239-all.jar",
-      "name": "sv-vmp-fabric",
-      "version": "xuX8fZOf",
+      "name": "vmp",
+      "version": "fabric-mc26.3-0.2.0+beta.7.239-all",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/fxxUqruK/versions/iIrM8ZKQ/voxy-0.2.20-beta.jar",
-      "name": "sv-voxy",
-      "version": "iIrM8ZKQ",
+      "name": "voxy-0.2.20",
+      "version": "beta",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/znQnhrkQ/versions/vVW0PxmM/voxy-extra-0.3.0%2B26.3.jar",
-      "name": "sv-voxy-extra",
-      "version": "vVW0PxmM",
+      "name": "voxy-extra",
+      "version": "0.3.0+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/cjH8wqHu/versions/kJ2kduMW/voxy-seam-fix-0.2.1.jar",
-      "name": "sv-voxy-seam-fix",
-      "version": "kJ2kduMW",
+      "name": "voxy-seam",
+      "version": "fix-0.2.1",
       "type": "mod"
     },
     {
@@ -765,909 +765,309 @@
     },
     {
       "url": "https://cdn.modrinth.com/data/84zcagOb/versions/FyW44DZ2/voxy-server-side-fabric.jar",
-      "name": "sv-voxy-server-side",
-      "version": "FyW44DZ2",
+      "name": "voxy-server",
+      "version": "side-fabric",
       "type": "mod"
     },
     {
       "url": "https://www.curseforge.com/api/v1/mods/1759628/files/10578928/download",
-      "name": "sv-voxymap-addon-for-bobby",
-      "version": "VoxyMap Addon 1.0.8",
+      "name": "voxymap",
+      "version": "addon-1.0.8",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/E0SdeAoH/versions/Qtnvg4rc/wakes-26.3-Fabric-1.4.2.jar",
-      "name": "sv-wakes-reforged",
-      "version": "Qtnvg4rc",
+      "name": "wakes",
+      "version": "26.3-Fabric-1.4.2",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/TRUXOjZf/versions/2Dt11skt/Weskerson%27s%20Torches.zip",
-      "name": "sv-weskersons-torches",
-      "version": "2Dt11skt",
+      "name": "sv-weskersons",
+      "version": "torches-2Dt11skt",
       "type": "resourcepack"
     },
     {
       "url": "https://cdn.modrinth.com/data/YJgkgKMm/versions/E7slFfkn/xaeros-map-server-utils-1.1.0.jar",
-      "name": "sv-xaeros-map-server-utils",
-      "version": "E7slFfkn",
+      "name": "xaeros",
+      "version": "map-server-utils-1.1.0",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/p9LXA4V1/xaerominimap-fabric-26.3-26.6.8.jar",
-      "name": "sv-xaeros-minimap",
-      "version": "p9LXA4V1",
+      "name": "xaerominimap",
+      "version": "fabric-26.3-26.6.8",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/xmFrv3cZ/xaeroworldmap-fabric-26.3-1.47.10.jar",
-      "name": "sv-xaeros-world-map",
-      "version": "xmFrv3cZ",
+      "name": "xaeroworldmap",
+      "version": "fabric-26.3-1.47.10",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar",
-      "name": "sv-yacl",
-      "version": "GAdyZJj9",
+      "name": "yet_another_config_lib_v3",
+      "version": "3.9.12+26.3-fabric",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/4qmvXRB9/versions/tsgt79sG/zconfig-1.0.0%2B26.x.jar",
-      "name": "sv-zconfig",
-      "version": "tsgt79sG",
+      "name": "zconfig",
+      "version": "1.0.0+26.x",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/OnlVIpq5/versions/spz6mS8r/zfastnoise-1.1.3%2B26.3.jar",
-      "name": "sv-zfastnoise",
-      "version": "spz6mS8r",
+      "name": "zfastnoise",
+      "version": "1.1.3+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/FRSaEVFk/versions/dsajJ1G9/zfastsurface-1.0.1%2B26.3.jar",
-      "name": "sv-zfastsurface",
-      "version": "dsajJ1G9",
+      "name": "zfastsurface",
+      "version": "1.0.1+26.3",
       "type": "mod"
     },
     {
       "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar",
-      "name": "sv-zoomify",
-      "version": "TmQ26dl5",
+      "name": "zoomify",
+      "version": "2.17.2+mc26.3-universal",
       "type": "mod"
     }
   ],
   "modify": [
     {
-      "type": "remove",
-      "pattern": "^mods/2032-world-height-1\\.4\\+datapack\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/AdminCommands-Fabric-Universal-1\\.13\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/AdvancedCoreInfo-fabric-26\\.3-1\\.7\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/AdvancedLootInfo-fabric-26\\.3-3\\.0\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/AdvancementPlaques-26\\.3-fabric-1\\.7\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/All-in-One-VeinMiner-TreeFelle-1\\.2\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/alternate-current-mc26\\.3-1\\.9\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/AmbientSounds_FABRIC_v6\\.3\\.11_mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/appleskin-fabric-mc26\\.3-3\\.0\\.10\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/architectury-fabric-22\\.1\\.9\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/BadOptimizations-3\\.0\\.3-26\\.1-4\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/baguettelib-26\\.3-Fabric-2\\.0\\.9\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/balm-fabric-26\\.3-26\\.3\\.0\\.4\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/beautifiedchatserver-26\\.3\\.0-4\\.1\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/better_tab-2\\.3\\.0\\+26\\.2-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/BetterF3-20\\.0\\.0-Fabric-26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/bettermounthud-1\\.3\\.1\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/bettersmoke-0\\.1\\.2\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/betterstats-5\\.10\\.0\\+fn-26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/brewingrecipes-26\\.3-1\\.0\\.0\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/c2me-fabric-mc26\\.3-0\\.4\\.2-alpha\\.0\\.134\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/chatanimation-fabric-1\\.3\\.6\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/chatpatches-8\\.0\\.1\\+26\\.3-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/cloth-config-fabric-26\\.3\\.172\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/collective-26\\.3\\.0-9\\.13\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/constantmusic-1\\.1\\.5-fabric\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/continuity-3\\.0\\.1\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/Controlling-fabric-26\\.3-26\\.3\\.4\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/craft_config-1\\.1\\.17\\+26\\.3-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/CreativeCore_FABRIC_v2\\.14\\.25_mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/cull-fewer-leaves-1\\.1\\.3\\+26\\.1-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/cwb-5\\.0\\.1\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/DailyDad-Server-fabric-26\\.3-4\\.0\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/dynamic-fps-3\\.11\\.11\\+minecraft-26\\.3\\.0-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/easy-leads-1\\.1\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/easyanvils-v26\\.3\\.1-mc26\\.3\\.x\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/easymagic-v26\\.3\\.1-mc26\\.3\\.x\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/easyshulkerboxes-v26\\.3\\.4-mc26\\.3\\.x\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/ecl-0\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/EnchantmentDescriptions-fabric-MC26\\.3-26\\.3\\.0\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/entity_model_features-3\\.3\\.17-26\\.3-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/entity_texture_features-7\\.2\\.11-26\\.3-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/entityculling-fabric-1\\.12\\.3-mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/Essential_1-5-3_fabric_26-3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/extra_entity_features-26\\.3-fabric-1\\.1\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/fabric-api-0\\.170\\.0\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/fabric-language-kotlin-1\\.14\\.4\\+kotlin\\.2\\.5\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/ferritecore-9\\.0\\.0-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/ForgeConfigAPIPort-v26\\.3\\.1-mc26\\.3\\.x-Fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/fzzy_config-0\\.7\\.7\\+fix3\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/gravestones-1\\.4\\.3\\+26\\.3\\+A\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/heywiki-1\\.9\\.1\\+26\\.3-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/Iceberg-26\\.3-fabric-1\\.4\\.3\\.1\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/ImmediatelyFast-Fabric-1\\.17\\.2\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/infinitetrading-26\\.3\\.0-6\\.1\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/inventoryessentials-fabric-26\\.3-26\\.3\\.0\\.6\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/inventorysorter-fabric-3\\.0\\.4\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/iris-fabric-1\\.11\\.7\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/IrisExtension-fabric-1\\.1\\.0-mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/Jade-mc26\\.3-Fabric-26\\.3\\.5\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/jamlib-fabric-2\\.3\\.3-26\\.3\\.x\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/jef-fabric-26\\.4\\.1-1\\.2\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/jukeboxaddition-1\\.0\\.0-26\\.3-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/krypton-0\\.3\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/litematica-fabric-26\\.3-0\\.29\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/lithium-fabric-0\\.26\\.6\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/livinghorizon-0\\.24\\.0-mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/malilib-fabric-26\\.3-0\\.30\\.4\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/modernfix-fabric-5\\.29\\.1-build\\.2\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/modmenu-21\\.0\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/morechathistory-2\\.0\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/MouseTweaks-fabric-mc26\\.3-2\\.31\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/musicnotification-fabric-3\\.4\\.0\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/obe\\+26\\.3-1\\.3\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/opentogether-v26\\.3\\.0-mc26\\.3\\.x\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/particle_core-0\\.3\\.3\\+fix1\\+26\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/pickupnotifier-v26\\.3\\.0-mc26\\.3\\.x\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/Ping-Wheel-1\\.13\\.1-fabric-26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/placeholder-api-3\\.2\\.0\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/pneumonocore-1\\.3\\.1\\+26\\.3\\+A\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/PresenceFootsteps-1\\.15\\.0\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/PrickleMC-fabric-MC26\\.3-26\\.3\\.0\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/puzzleslib-v26\\.3\\.19-mc26\\.3\\.x\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/reeses-sodium-options-fabric-2\\.2\\.5\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/rightclickharvest-fabric-4\\.7\\.2-26\\.3\\.x\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/RoughlyEnoughItems-26\\.3\\.825\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/RoughlyEnoughProfessions-fabric-26\\.3-10\\.0\\.0\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/runesight-fabric-1\\.0\\.0\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/ScalableLux-fabric-mc26\\.3-0\\.3\\.0-alpha\\.0\\.7-all\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/Searchables-fabric-26\\.3-1\\.0\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/seeu-fabric-26\\.3-0\\.9\\.6\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/simplemodsync-fabric-26\\.3-1\\.4\\.2\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/skinlayers3d-fabric-1\\.12\\.0-mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/sodium-extra-fabric-0\\.9\\.5\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/sodium-fabric-0\\.9\\.2\\+mc26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/sound-physics-remastered-fabric-1\\.5\\.5\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/spark-1\\.10\\.199-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/stackrefill-26\\.3\\.0-6\\.2\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]§l3D§f\\ Ladders\\ v1\\.2\\.3\\ \\-\\ 26\\.4\\.zip$",
+      "result": "sv-3d-ladders-5AwqwB2M.zip",
       "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/standing_on_air-universal-26\\.3-26\\.4\\.1-1\\.2\\.1\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/tcdcommons-5\\.10\\.0\\+fn-26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/trade-cycling-fabric-1\\.0\\.23\\+26\\.3\\.jar$",
-      "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/TrueAdaptiveMusic-fabric-2\\.10\\.1\\+26\\.3\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]§l3D§f\\ Ladders\\ v1\\.2\\.3\\ \\-\\ 26\\.4\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/tt20-0\\.9\\.4\\+mc26\\.3-fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/vanilla-refresh-1\\.4\\.33\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/visualworkbench-v26\\.3\\.0-mc26\\.3\\.x\\+fabric\\.jar$",
-      "path": ".",
-      "when": "after-sync"
-    },
-    {
-      "type": "remove",
-      "pattern": "^mods/vmp-fabric-mc26\\.3-0\\.2\\.0\\+beta\\.7\\.239-all\\.jar$",
+      "type": "rename",
+      "pattern": "^mods[/\\\\]AmbientSounds_FABRIC_v6\\.3\\.11_mc26\\.3\\.jar$",
+      "result": "sv-ambientsounds-LFUkYKC1.jar",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/voicechat-fabric-2\\.6\\.28\\+26\\.3\\.jar$",
+      "pattern": "^mods[/\\\\]AmbientSounds_FABRIC_v6\\.3\\.11_mc26\\.3\\.jar$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/Voxy\\ SeedGen\\ 0\\.3\\.1\\ 26\\.3\\ Fabric\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]Better\\ Lanterns\\ v1\\.4\\.1\\ \\-\\ 26\\.4\\.zip$",
+      "result": "sv-better-lanterns-WinXZxj9.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/voxy-0\\.2\\.20-beta\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]Better\\ Lanterns\\ v1\\.4\\.1\\ \\-\\ 26\\.4\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/voxy-extra-0\\.3\\.0\\+26\\.3\\.jar$",
+      "type": "rename",
+      "pattern": "^mods[/\\\\]CreativeCore_FABRIC_v2\\.14\\.25_mc26\\.3\\.jar$",
+      "result": "sv-creativecore-pB8O6fTf.jar",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/voxy-seam-fix-0\\.2\\.1\\.jar$",
+      "pattern": "^mods[/\\\\]CreativeCore_FABRIC_v2\\.14\\.25_mc26\\.3\\.jar$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/voxy-server-side-fabric\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]EvenBetterEnchants_v3_1\\.21\\.5\\+\\.zip$",
+      "result": "sv-even-better-enchants-scd0ojNG.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/voxymap-addon-1\\.0\\.8\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]EvenBetterEnchants_v3_1\\.21\\.5\\+\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/wakes-26\\.3-Fabric-1\\.4\\.2\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]Fancy\\ Crops\\ v1\\.4\\.zip$",
+      "result": "sv-fancy-crops-I3d6FlUX.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/xaerominimap-fabric-26\\.3-26\\.6\\.8\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]Fancy\\ Crops\\ v1\\.4\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/xaeros-map-server-utils-1\\.1\\.0\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]FreshAnimations_v1\\.11\\.2_26\\.1\\+\\.zip$",
+      "result": "sv-fresh-animations-xfE3qfr5.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/xaeroworldmap-fabric-26\\.3-1\\.47\\.10\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]FreshAnimations_v1\\.11\\.2_26\\.1\\+\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/xercapaint-26\\.3-2\\.0\\.0\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]Icons\\ v\\.1\\.14\\.zip$",
+      "result": "sv-icons-5mLQJaIu.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/yet_another_config_lib_v3-3\\.9\\.12\\+26\\.3-fabric\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]Icons\\ v\\.1\\.14\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/zconfig-1\\.0\\.0\\+26\\.x\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]LowOnFire\\ v26\\.2§8\\.zip$",
+      "result": "sv-low-on-fire-yQdcUfnr.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/zfastnoise-1\\.1\\.3\\+26\\.3\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]LowOnFire\\ v26\\.2§8\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^mods/zfastsurface-1\\.0\\.1\\+26\\.3\\.jar$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]NewGlowingOres\\-§6\\[Border\\]§r\\.zip$",
+      "result": "sv-new-glowing-ores-BG46xXmQ.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^mods/zoomify-2\\.17\\.2\\+mc26\\.3-universal\\.jar$",
+      "pattern": "^resourcepacks[/\\\\]NewGlowingOres\\-§6\\[Border\\]§r\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/Better\\ Lanterns\\ v1\\.4\\.1\\ -\\ 26\\.4\\.zip$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]Os'\\ Colorful\\ Grasses\\ \\(Tall\\)\\.zip$",
+      "result": "sv-os-colorful-grasses-PQqK5ppM.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/Better-Leaves-9\\.6\\.zip$",
+      "pattern": "^resourcepacks[/\\\\]Os'\\ Colorful\\ Grasses\\ \\(Tall\\)\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/EvenBetterEnchants_v3_1\\.21\\.5\\+\\.zip$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]Rainbow\\ Enchanted\\ Glint\\ 1\\.1\\.zip$",
+      "result": "sv-rainbow-enchantment-glint-4aAhhR1m.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/Fancy\\ Crops\\ v1\\.4\\.zip$",
+      "pattern": "^resourcepacks[/\\\\]Rainbow\\ Enchanted\\ Glint\\ 1\\.1\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/FreshAnimations_v1\\.11\\.2_26\\.1\\+\\.zip$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]RAYs_3D_Ladders_v2\\.5\\.zip$",
+      "result": "sv-rays-3d-ladders-6ubKzVD3.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/Icons\\ v\\.1\\.14\\.zip$",
+      "pattern": "^resourcepacks[/\\\\]RAYs_3D_Ladders_v2\\.5\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/LowOnFire\\ v26\\.2§8\\.zip$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]RAYs_3D_Rails_v3\\.8\\.zip$",
+      "result": "sv-rays-3d-rails-1kzNAKfd.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/NewGlowingOres-§6\\[Border\\]§r\\.zip$",
+      "pattern": "^resourcepacks[/\\\\]RAYs_3D_Rails_v3\\.8\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/Os'\\ Colorful\\ Grasses\\ \\(Tall\\)\\.zip$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]§aReimagined§0_§8\\[v1\\.63\\.7\\]§0\\.zip$",
+      "result": "sv-reimagined-3tFrhmJ5.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/Rainbow\\ Enchanted\\ Glint\\ 1\\.1\\.zip$",
+      "pattern": "^resourcepacks[/\\\\]§aReimagined§0_§8\\[v1\\.63\\.7\\]§0\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/RAYs_3D_Ladders_v2\\.5\\.zip$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]Weskerson's\\ 3D\\ Items\\.zip$",
+      "result": "sv-tools-and-utils-Y7lmVtnz.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/RAYs_3D_Rails_v3\\.8\\.zip$",
+      "pattern": "^resourcepacks[/\\\\]Weskerson's\\ 3D\\ Items\\.zip$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/Weskerson's\\ 3D\\ Items\\.zip$",
+      "type": "rename",
+      "pattern": "^mods[/\\\\]Voxy\\ SeedGen\\ 0\\.3\\.1\\ 26\\.3\\ Fabric\\.jar$",
+      "result": "sv-voxy-seedgen-rTy1nXtO.jar",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/Weskerson's\\ Torches\\.zip$",
+      "pattern": "^mods[/\\\\]Voxy\\ SeedGen\\ 0\\.3\\.1\\ 26\\.3\\ Fabric\\.jar$",
       "path": ".",
       "when": "after-sync"
     },
     {
-      "type": "remove",
-      "pattern": "^resourcepacks/§aReimagined§0_§8\\[v1\\.63\\.7\\]§0\\.zip$",
+      "type": "rename",
+      "pattern": "^resourcepacks[/\\\\]Weskerson's\\ Torches\\.zip$",
+      "result": "sv-weskersons-torches-2Dt11skt.zip",
       "path": ".",
-      "when": "after-sync"
+      "when": "pre-sync"
     },
     {
       "type": "remove",
-      "pattern": "^resourcepacks/§l3D§f\\ Ladders\\ v1\\.2\\.3\\ -\\ 26\\.4\\.zip$",
+      "pattern": "^resourcepacks[/\\\\]Weskerson's\\ Torches\\.zip$",
       "path": ".",
       "when": "after-sync"
     }

@@ -17,7 +17,7 @@ https://raw.githubusercontent.com/MrLabRat/server-pack-sync/master/pack.json
 
 Personal files stay local: `options.txt`, `config/`, shader choice, Xaero waypoints, and extra mods you added yourself.
 
-The first sync downloads pack mods and resource packs under `sv-` names, then removes the old pack filenames. Extra mods with different filenames are left alone.
+Simple Mod Sync recognizes the pack files already in the instance, so the first launch does not reinstall them. Extra mods with different filenames are left alone.
 
 ## Updating the pack
 
