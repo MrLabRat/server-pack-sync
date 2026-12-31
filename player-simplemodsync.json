@@ -1,0 +1,11 @@
+{
+  "seen": {
+    "init_screen": true,
+    "allow_sync_progress_popup": true,
+    "allow_needs_restart_popup": true
+  },
+  "sync": {
+    "schema_file_url": "https://raw.githubusercontent.com/MrLabRat/server-pack-sync/master/pack.json",
+    "sync_on_startup": true
+  }
+}
