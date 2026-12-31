@@ -26,4 +26,4 @@ The first sync downloads pack mods and resource packs under `sv-` names, then re
 3. Commit and push `pack.json`.
 4. Tell players to launch the game.
 
-Disabled jars such as Essential are skipped. When a pack file is removed, keep a removal entry for it until every player has launched once.
+Disabled jars are skipped. When a pack file is removed, keep a removal entry for it until every player has launched once.

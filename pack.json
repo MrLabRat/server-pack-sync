@@ -284,6 +284,12 @@
       "type": "mod"
     },
     {
+      "url": "https://cdn.modrinth.com/data/k2ZPuTBm/versions/wexdDE9W/Essential_1-5-3_fabric_26-3.jar",
+      "name": "sv-essential",
+      "version": "wexdDE9W",
+      "type": "mod"
+    },
+    {
       "url": "https://cdn.modrinth.com/data/6udpuGCH/versions/scd0ojNG/EvenBetterEnchants_v3_1.21.5%2B.zip",
       "name": "sv-even-better-enchants",
       "version": "scd0ojNG",
@@ -1086,6 +1092,12 @@
     {
       "type": "remove",
       "pattern": "^mods/entityculling-fabric-1\\.12\\.3-mc26\\.3\\.jar$",
+      "path": ".",
+      "when": "after-sync"
+    },
+    {
+      "type": "remove",
+      "pattern": "^mods/Essential_1-5-3_fabric_26-3\\.jar$",
       "path": ".",
       "when": "after-sync"
     },
