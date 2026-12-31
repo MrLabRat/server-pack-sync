@@ -422,6 +422,12 @@
       "type": "mod"
     },
     {
+      "url": "https://github.com/MrLabRat/server-pack-sync/releases/download/jukeboxdl-1.0.0/jukeboxdl-1.0.0.jar",
+      "name": "jukeboxdl",
+      "version": "1.0.0",
+      "type": "mod"
+    },
+    {
       "url": "https://cdn.modrinth.com/data/iBZozRpb/versions/IGfx6QDF/jef-fabric-26.4.1-1.2.0.jar",
       "name": "jef",
       "version": "fabric-26.4.1-1.2.0",
